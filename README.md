@@ -166,6 +166,20 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for more informati
 <br/>
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1f6feb,100:8957e5&height=110&section=header&text=LET'S%20CONNECT&fontSize=45&fontColor=ffffff&animation=fadeIn" width="380" alt="connect" />
+
+<br/>
+
+<a href="https://wa.me/201200655872?text=Hi%20SoftwaresHug%2C%20I%20found%20GlobalSMS-Gateway%20on%20GitHub!"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Message%20me%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&logoSize=auto" height="65" alt="WhatsApp" /></a>
+&nbsp;&nbsp;
+<a href="https://t.me/SlotsScraps"><img src="https://img.shields.io/badge/%E2%9C%88%EF%B8%8F%20Message%20me%20on%20Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&logoSize=auto" height="65" alt="Telegram" /></a>
+
+<br/><br/>
+
+**+20 120 065 5872** &nbsp;•&nbsp; **@SlotsScraps**
+
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&color=8957E5&center=true&vCenter=true&width=900&height=50&lines=Open+Source+under+MIT+License+%E2%80%A2+Stars+%26+PRs+Welcome!" alt="footer typing" />
 </div>
 
