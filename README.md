@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:1f6feb,100:8957e5&height=360&section=header&text=GlobalSMS%20Gateway&fontSize=86&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=Global%20Bulk%20SMS%20Worldwide%20%E2%80%A2%20Multi-SIM%2C%20Android%20APK%2C%20SMPP%20%26%20CRM&descAlignY=66&descSize=22" width="100%" alt="GlobalSMS Gateway Header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:1f6feb,100:8957e5&height=360&section=header&text=GlobalSMS%20Gateway&fontSize=86&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=Global%20Bulk%20SMS%20Worldwide%20%E2%80%A2%20Multi-SIM%20%E2%80%A2%20SMPP%20%E2%80%A2%20CRM&descAlignY=66&descSize=24" width="100%" alt="GlobalSMS Gateway Header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2600&pause=600&color=58A6FF&center=true&vCenter=true&width=1100&height=75&lines=Send+Bulk+SMS+Worldwide+with+Zero+Vendor+Lock-In;Local+SIM+Modems+%2B+Android+APK+for+Domestic+Traffic;SMPP+TRX%2C+Twilio+%26+Vonage+for+200%2B+Countries;Enterprise+CRM+for+100k%2B+Contacts+%26+White-Label+Resellers" alt="typing" />
 
@@ -147,7 +147,7 @@ Then open **SenderSMS Gateway** on your phone, grant SMS permissions, and add a 
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1f6feb,100:8957e5&height=100&section=header&text=CONTRIBUTING%20%26%20LICENSE&fontSize=36&fontColor=ffffff&animation=fadeIn" width="460" alt="Contributing & License" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1f6feb,100:8957e5&height=100&section=header&text=CONTRIBUTING%20%E2%80%A2%20LICENSE&fontSize=36&fontColor=ffffff&animation=fadeIn" width="460" alt="Contributing and License" />
 </div>
 
 ### 🤝 Contributing
