@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+*.db
+*.db-shm
+*.db-wal
+.env
+.superpowers/
+coverage/
+playwright-report/
+test-results/
+*.exe
+*.apk
+android-gateway-apk/.gradle/
+android-gateway-apk/build/
+android-gateway-apk/app/build/
+android-gateway-apk/local.properties
